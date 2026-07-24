@@ -1,0 +1,11 @@
+SiteID,CityZone,Temperature,Humidity,WindSpeed,TrafficCount,PM2_5,AQI
+1,Residential,28,72,5,2500,18,52
+2,Residential,29,75,6,2700,20,55
+3,Commercial,31,68,4,6200,48,101
+4,Commercial,32,,5,7000,61,121
+5,Industrial,35,62,2,9500,98,183
+6,Industrial,36,60,1,11000,145,251
+7,Industrial,34,64,3,9800,102,191
+8,Residential,27,78,6,2200,16,49
+9,Commercial,30,69,5,6400,51,109
+10,Industrial,39,58,0.5,25000,420,487
