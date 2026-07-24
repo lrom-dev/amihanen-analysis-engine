@@ -1,7 +1,0 @@
-variable,comparison,lr_statistic,df_diff,p_value
-DC_Voltage,full_vs_null,inf,14,0.0
-DC_Voltage,full_vs_main_effects,inf,8,0.0
-DC_Current,full_vs_null,inf,14,0.0
-DC_Current,full_vs_main_effects,inf,8,0.0
-DC_Power,full_vs_null,inf,14,0.0
-DC_Power,full_vs_main_effects,,8,
