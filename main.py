@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import json
 
-from data.master_dataset import DATA
+from dataset_main.master_dataset import DATA
 from utils.validation import load_dataframe, add_detection_flag
 from utils.config import OUTPUT_DIR, FIGURES_DIR, RESULTS_DIR, TABLES_DIR
 from utils.export_helpers import save_json
